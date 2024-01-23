@@ -147,3 +147,5 @@ I'm still working out the details of my philosophy around donations and compensa
 ## Footnotes
 
 <a name="footnote-1">1</a>: This guide is partially inspired by https://opensource.guide/best-practices.
+
+# updated 2024-01-23T15:58:24
